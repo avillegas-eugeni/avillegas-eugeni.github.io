@@ -301,6 +301,11 @@ form {
     gap: 1rem;
 }
 
+.input-field {
+    flex: 1;
+    width: 95%;
+}
+
 form h2 {
     font-size: 2rem;
     margin-top: 0;
@@ -317,7 +322,8 @@ form h2::after {
 }
 
 form input, form textarea {
-    flex: 1 1 0;
+    flex: 1;
+    width: stretch;
     border: 1px solid var(--color-border);
     border-radius: 1rem;
     background-color: var(--background-transparent);
