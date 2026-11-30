@@ -415,6 +415,7 @@ form input[type="checkbox"] {
 .error-msg {
     display: none;
     margin-top: 0.5rem;
+    margin-left: 0.5rem;
     color: var(--color-text-error);
     font-size: 0.9rem;
 }
