@@ -98,9 +98,14 @@
                         <span class="error-msg">Introdueix un correu vàlid.</span>
                     </div>
                 </div>
-
-                <textarea id="message" name="message" placeholder="Missatge *" required></textarea>
-                <span class="error-msg">Introdueix un missatge per poder enviar.</span>
+                <div class="input-field">
+                    <input type="text" id="subject" name="subject" placeholder="Assumpte *" required>
+                    <span class="error-msg">Introdueix un assumpte per poder enviar.</span>
+                </div>
+                <div class="input-field">
+                    <textarea id="message" name="message" placeholder="Missatge *" required></textarea>
+                    <span class="error-msg">Introdueix un missatge per poder enviar.</span>
+                </div>
 
                 <div class="checkbox-line">
                     <input type="checkbox" name="checkbox" required>
