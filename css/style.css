@@ -288,25 +288,25 @@ section .left {
 
 /* 3. INFORMACIÓ DE CONTACTE */
 
-form dl {
+#contact dl {
     display: flex;
     flex-direction: column;
     gap: 1rem;
 }
 
-form dl .contact {
+#contact dl .contact {
     padding: 1rem 1.25rem;
 }
 
-form dt {
+#contact dt {
     color: var(--color-text-base);
 }
 
-form dd {
+#contact dd {
     margin: 0;
 }
 
-form dd a {
+#contact dd a {
     color: var(--color-span);
 }
 
