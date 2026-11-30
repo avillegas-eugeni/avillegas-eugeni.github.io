@@ -252,6 +252,7 @@ main section .description {
 
 section .left {
     flex: 1;
+    min-width: 650px;
 }
 
 
