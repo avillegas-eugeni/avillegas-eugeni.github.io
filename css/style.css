@@ -51,8 +51,6 @@ body:has(#contact:target) {
 
 header {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
     margin-bottom: 3rem;
     animation: fadeIn 0.7s ease-out forwards;
 }
@@ -438,8 +436,8 @@ form input:not([type="checkbox"]):user-invalid + .error-msg {
 
 .buttons-line {
     display: flex;
-    justify-content: center;
     width: 100%;
+    margin-top: auto;
     gap: 1rem;
 }
 
@@ -447,7 +445,8 @@ form button {
     background-color: var(--color-buttons);
     border: none;
     border-radius: 3rem;
-    padding: 0.5rem calc(19%);
+    width: 100%;
+    padding: 0.5rem 0;
     font-family: var(--font-family-button);
     font-size: var(--font-size-button);
     font-weight: var(--font-weight-button);
