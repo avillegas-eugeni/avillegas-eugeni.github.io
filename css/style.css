@@ -117,6 +117,7 @@ body:has(#contact:target) header nav ul li a[href="#contact"]::after {
 main {
     display: flex;
     flex-direction: column;
+    overflow-x: hidden;
 }
 
 main section {
