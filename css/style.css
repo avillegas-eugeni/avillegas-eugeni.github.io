@@ -117,7 +117,7 @@ body:has(#contact:target) header nav ul li a[href="#contact"]::after {
 main {
     display: flex;
     flex-direction: column;
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 main section {
@@ -235,6 +235,13 @@ section .about-right {
     flex: 1;
     min-width: 650px;
     text-align: justify;
+}
+
+section .about-right p:not(.nom) {
+    animation: fadeInRight 0.7s ease-out forwards;
+}
+section .about-right .about-details {
+    animation: fadeInRight 0.7s ease-out forwards;
 }
 
 /* ========================================================================================================
