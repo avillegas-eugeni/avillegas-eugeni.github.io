@@ -243,24 +243,26 @@
                     </dl>
                 </div>
             </div>
-            <form action="#thanks" method="get">
+            <form id="contact-form" aria-describedby="form-notice">
                 <h2>Envia'm un missatge</h2>
+                <p id="form-notice">Aquest formulari és una demostració. L'enviament real no està configurat i el missatge no s'enviarà. Pots contactar-me per correu electrònic.</p>
                 <div class="input-line">
                     <div class="input-field">
-                        <input type="text" id="name" name="name" placeholder="Nom *" required>
-                        <span class="error-msg">Introdueix el teu nom.</span>
+                        <input type="text" id="name" name="name" placeholder="Nom i cognoms *" maxlength="100" required>
+                        <span class="error-msg">Introdueix el teu nom i cognoms.</span>
                     </div>
                     <div class="input-field">
-                        <input type="email" id="email" name="email" placeholder="Email *" required>
+                        <input type="email" id="email" name="email" placeholder="Email *" maxlength="100" 
+                        pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" required>
                         <span class="error-msg">Introdueix un correu vàlid.</span>
                     </div>
                 </div>
                 <div class="input-field">
-                    <input type="text" id="subject" name="subject" placeholder="Assumpte *" required>
+                    <input type="text" id="subject" name="subject" placeholder="Assumpte *" maxlength="100" required>
                     <span class="error-msg">Introdueix un assumpte per poder enviar.</span>
                 </div>
                 <div class="input-field">
-                    <textarea id="message" name="message" placeholder="Missatge *" required></textarea>
+                    <textarea id="message" name="message" placeholder="Missatge *" maxlength="500" required></textarea>
                     <span class="error-msg">Introdueix un missatge per poder enviar.</span>
                 </div>
 
@@ -271,8 +273,9 @@
                 </div>
                 <div class="buttons-line">
                     <button type="reset">Netejar</button>
-                    <button type="submit">Enviar</button>
+                    <button type="submit" id="validate-form">Comprovar dades</button>
                 </div>
+                <p id="validation-result" role="status"></p>
             </form>
         </section>
     </main>

@@ -183,7 +183,7 @@ main section span {
 }
 
 main section .description {
-    max-width: 80%;
+    max-width: 83%;
     font-family:Arial, Helvetica, sans-serif;
     font-size: 1.3rem;
     animation: fadeInLeft 0.7s ease-out forwards;
@@ -286,6 +286,7 @@ section .project-card {
 
 section .project-card:hover {
     transform: scale(1.05);
+    border: 2px solid var(--color-border);
 }
 
 section .project-image {
